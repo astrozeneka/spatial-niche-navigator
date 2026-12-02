@@ -1,0 +1,1 @@
+{"root":["./src/App.tsx","./src/Colorbar.tsx","./src/GLColorbar.tsx","./src/GLHeatmap.tsx","./src/gl.ts","./src/main.tsx","./src/ticks.ts","./src/vite-env.d.ts"],"version":"5.9.3"}

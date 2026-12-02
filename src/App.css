@@ -1,0 +1,514 @@
+.app-layout {
+  display: flex;
+  flex-direction: row;
+  align-items: stretch;
+  height: 100vh;
+  padding: 0 1rem;
+  box-sizing: border-box;
+  font-family: sans-serif;
+  color: #111;
+}
+
+.left-column {
+  display: flex;
+  flex-direction: column;
+  flex: 0 0 auto;
+  min-width: 0;
+  min-height: 0;
+  height: 100%;
+}
+
+.chart-upper {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem 0 0.5rem;
+}
+
+.chart-pane {
+  width: 100%;
+  min-width: 0;
+}
+
+.chart-lower {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  padding-bottom: 1rem;
+}
+
+.canvas-placeholder {
+  flex: 1;
+  min-height: 0;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+}
+
+.divider {
+  flex: 0 0 4px;
+  margin: 0 0.5rem;
+  cursor: col-resize;
+  background: #ddd;
+}
+
+.divider:hover {
+  background: #ccc;
+}
+
+.right-column {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  height: 100%;
+  min-width: 0;
+  padding: 1rem 0;
+  box-sizing: border-box;
+}
+
+.de-panel {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 0;
+}
+
+.de-scroll {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding-right: 0.5rem;
+}
+
+.de-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.de-section-title {
+  align-self: flex-start;
+  margin: 0 0 0.5rem;
+  font-size: 0.9rem;
+  color: #333;
+}
+
+.de-section .volcano-plot,
+.de-section .side-image {
+  max-width: 380px;
+}
+
+.de-divider {
+  width: 100%;
+  border: none;
+  border-top: 1px solid #ccc;
+  margin: 0;
+}
+
+.right-tab-bar {
+  display: flex;
+  gap: 0.5rem;
+  flex: 0 0 auto;
+  margin-bottom: 0.5rem;
+}
+
+.right-tab-button {
+  padding: 0.5rem 0.75rem;
+  font-size: 0.85rem;
+  font-family: inherit;
+  background: #eee;
+  color: #444;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.right-tab-button:hover {
+  background: #e2e2e2;
+}
+
+.right-tab-button-active {
+  background: #222;
+  color: #fff;
+  border-color: #222;
+}
+
+.enrichr-panel {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 0;
+}
+
+.enrichr-volcano {
+  flex: 0 0 auto;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 0.5rem;
+}
+
+.enrichr-volcano .volcano-plot {
+  max-width: 320px;
+}
+
+.enrichr-genesets {
+  display: flex;
+  gap: 0.6rem;
+  flex: 0 0 auto;
+  margin-bottom: 0.5rem;
+}
+
+.enrichr-geneset {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.enrichr-geneset-title {
+  margin: 0 0 0.3rem;
+  font-size: 0.75rem;
+  color: #444;
+}
+
+.enrichr-geneset-textarea {
+  width: 100%;
+  height: 4.5rem;
+  resize: vertical;
+  box-sizing: border-box;
+  font-family: ui-monospace, monospace;
+  font-size: 0.65rem;
+  line-height: 1.2;
+  padding: 0.3rem;
+  border: 1px solid #ccc;
+  background: #f9f9f9;
+  color: #111;
+}
+
+.enrichr-scroll {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+.enrichr-columns {
+  display: flex;
+  gap: 0.75rem;
+  align-items: flex-start;
+}
+
+.enrichr-column {
+  flex: 1;
+  min-width: 0;
+}
+
+.enrichr-column-title {
+  margin: 0 0 0.4rem;
+  font-size: 0.8rem;
+  color: #333;
+}
+
+.enrichr-grid {
+  display: flex;
+  flex-wrap: wrap;
+  align-content: flex-start;
+  gap: 0.6rem;
+}
+
+.enrichr-card {
+  flex: 0 0 220px;
+  width: 220px;
+  min-width: 0;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  padding: 0.5rem;
+  box-sizing: border-box;
+}
+
+.enrichr-card-title {
+  margin: 0 0 0.4rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #b22222;
+}
+
+.enrichr-row {
+  position: relative;
+  min-width: 0;
+  height: 1.3rem;
+  margin-bottom: 2px;
+  background: #f5f5f5;
+}
+
+.enrichr-bar {
+  position: absolute;
+  inset: 0 auto 0 0;
+  height: 100%;
+}
+
+.enrichr-empty {
+  margin: 0 0 2px;
+  font-size: 0.68rem;
+  color: #666;
+}
+
+.enrichr-label {
+  position: relative;
+  z-index: 1;
+  display: block;
+  padding: 0 0.3rem;
+  font-size: 0.62rem;
+  line-height: 1.3rem;
+  color: #111;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.right-tab-content {
+  flex: 1;
+  min-height: 0;
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+}
+
+.tab-bar {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.tab-button {
+  flex: 1;
+  padding: 0.5rem 0.75rem;
+  font-size: 0.85rem;
+  font-family: inherit;
+  background: #eee;
+  color: #444;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.tab-button:hover {
+  background: #e2e2e2;
+}
+
+.tab-button-active {
+  background: #222;
+  color: #fff;
+  border-color: #222;
+}
+
+.side-image {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.side-placeholder {
+  color: #666;
+  font-size: 0.85rem;
+}
+
+.clickable {
+  cursor: zoom-in;
+}
+
+.fullscreen-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.85);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  cursor: zoom-out;
+  padding: 2rem;
+  box-sizing: border-box;
+}
+
+.fullscreen-image {
+  max-width: 100%;
+  max-height: 100%;
+  box-shadow: 0 0 2rem rgba(0, 0, 0, 0.6);
+}
+
+.volcano-plot {
+  display: grid;
+  grid-template-columns: 1.1rem 1fr;
+  grid-template-rows: 1fr 1.1rem;
+}
+
+.volcano-plot img {
+  grid-column: 2;
+  grid-row: 1;
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.volcano-ylabel {
+  grid-column: 1;
+  grid-row: 1;
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  text-align: center;
+  font-size: 0.8rem;
+}
+
+.volcano-xlabel {
+  grid-column: 2;
+  grid-row: 2;
+  text-align: center;
+  font-size: 0.8rem;
+}
+
+.volcano-placeholder {
+  color: #666;
+  font-size: 0.85rem;
+}
+
+.chart {
+  display: flex;
+  flex-direction: column;
+}
+
+.row {
+  --row-height: 150px;
+  display: flex;
+  align-items: stretch;
+  margin-bottom: .5rem;
+}
+
+.y-ticks {
+  flex: 0 0 6rem;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  text-align: right;
+  padding-right: 0.5rem;
+  font-size: 0.62rem;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.heatmap-wrap {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+  height: var(--row-height);
+}
+
+.texture {
+  display: block;
+  width: 100%;
+  height: 100%;
+  image-rendering: pixelated;
+  border: 1px solid #222;
+  box-sizing: border-box;
+}
+
+.highlight-box {
+  position: absolute;
+  box-sizing: border-box;
+  pointer-events: none;
+}
+
+.highlight-hover {
+  border: 1px solid red;
+  opacity: 0.5;
+}
+
+.highlight-active {
+  border: 2px solid red;
+  opacity: 1;
+}
+
+.legend {
+  flex: 0 0 6rem;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-left: 0.75rem;
+}
+
+.colorbar-box {
+  position: relative;
+  flex: 0 0 auto;
+  width: 3.6rem;
+  height: var(--row-height);
+}
+
+.cb-canvas {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 1rem;
+  height: 100%;
+  border: 1px solid #222;
+  box-sizing: border-box;
+}
+
+.cb-ticks {
+  position: absolute;
+  left: 1rem;
+  top: 0;
+  width: 2.6rem;
+  height: 100%;
+}
+
+.cb-tick {
+  position: absolute;
+  left: 0;
+  display: flex;
+  align-items: center;
+  transform: translateY(-50%);
+}
+
+.cb-tick-mark {
+  width: 4px;
+  height: 1px;
+  background: #222;
+  flex: 0 0 auto;
+}
+
+.cb-tick-label {
+  margin-left: 3px;
+  font-size: 0.68rem;
+  font-variant-numeric: tabular-nums;
+  color: #222;
+  white-space: nowrap;
+}
+
+.legend-title {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  font-size: 0.8rem;
+  max-height: 100px;
+  text-align: center;
+}
+
+.x-ticks {
+  flex: 1;
+  position: relative;
+  height: 1rem;
+  font-size: 0.7rem;
+}
+
+.x-ticks span {
+  position: absolute;
+  transform: translateX(-50%);
+}
+
+.x-label {
+  text-align: center;
+  margin: 0.25rem 0 0;
+  font-size: 0.8rem;
+}
